@@ -176,9 +176,3 @@ images/  renders
 > [!IMPORTANT]
 > [CC BY-NC-SA 4.0](LICENSE): puedes imprimir, modificar y compartir el diseño si citas al autor, no lo usas con fines
 > comerciales y compartes tus versiones con la misma licencia. Si quieres vender impresiones, pregunta antes al autor.
-
-<div align="center">
-
-¿Te ha servido para tus pruebas? Dale una ⭐ al repositorio y comparte una foto de tu montaje en *Issues*.
-
-</div>
